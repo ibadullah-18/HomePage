@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="./basked.js"></script>
+    <script defer src="./script.js"></script>
+    <link rel="stylesheet" href="styl.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Basket</title>
+</head>
+<body>
+    <div class=" mt-[60px] h-[73px] w-full border-b border-gray-300 ">
+        <div class="flex justify-between items-center mx-[135px] 4">
+            <h1 class="font-bold text-2xl ">Exclusive</h1>
+    
+            <div class = " flex ">
+                <div class=" flex flex-row bg-[#F5F5F5] border-none rounded-lg px-2">
+                    <input type="search" placeholder="What are you looking for?"class="w-55">
+                    <img src="png/Component 2.png" alt="" class="">
+                </div>     
+                <div class="flex flex-row ml-4">
+                    <button class="Basket"><img src="png/Cart1 with buy.png" alt="" class="mx-4 "></button>
+                    <button><img src="png/user.png" alt=""></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="w-[1172px] h-[56px] ml-[150px] mt-[100px] flex flex-row justify-between items-center">
+        <h1 id="basketTotal" class="text-[20px] font-Poppins">Basket</h1>
+        <button     class="w-[234px] h-[56px] border border-gray-400 rounded">Clear all</button>
+    </div>
+    <!--  -->
+    <div id="containers" class="ml-[150px] mt-[25px]"></div>
+    <div id="BasketTotalPrice" class="w-[200px] h-[10px] mt-[50px] ml-[1172px]"></div>
+        <div class="w-[1240px] h-[108px] mt-[25px] ml-[135px] flex flex-row-reverse items-center gap-[500px]">
+            <div class="w-[46px] h-[46px] transition transform hover:scale-101 hover:shadow-2xl mt-[100px]"><button id="filluparrow"><img src="/ders7/png/Fill with Up Arrow.png" alt=""></button></div>
+            <div id="viewMoreBtn" class="w-[179px] h-[56px] mr-[60px] mt-[100px] rounded-lg bg-[#DB4444] transition transform hover:scale-103 hover:shadow-2xl cursor-pointer">
+                <button id="viewMoreButton"  class="py-4 px-12 text-white">View More</button>
+            </div>
+        </div>
+    <!--     -->
+
+    <div class="w-full h-[350px] mt-[100px] bg-black flex flex-row justify-center items-center items-start gap-[100px] py-[70px]"> 
+        <div class="w-[217px] text-white flex flex-col gap-4">
+            <h1 class="text-[24px]">Exclusive</h1>
+            <p class="text-[20px] mt-[5px]">Subscribe</p>
+            <p class="text-[16px] mt-[5px]">Get 10% off your first order</p>
+            <div class="w-[195px] h-[40px] border border-white rounded-[3px] flex flex-row items-center ">
+                <input type="email" placeholder="Enter your email" class="w-[160px] pl-5 bg-black outline-none">
+                <img src="/ders7/png/icon-send.png" alt="">
+            </div>
+        </div>
+        <div class="w-[175px] text-white flex flex-col gap-4">
+            <h1 class="text-[24px]">Support</h1>
+            <p class="text-[16px] mt-[5px]">111 Bijoy sarani, Dhaka,  DH 1515, Bangladesh.</p>
+            <p class="text-[16px]"><a href="">exclusive@gmail.com</a></p>
+            <p class="text-[16px]">+88015-88888-9999</p>
+        </div>
+        <div class="w-[123px] text-white flex flex-col gap-4">
+            <h1 class="text-[24px]">Account</h1>
+            <p class="text-[16px] mt-[5px]">My Account</p>
+            <p class="text-[16px]">Login / Register</p>
+            <p class="text-[16px]">Basket</p>
+            
+        </div>
+        <div class="w-[120px] text-white flex flex-col gap-4">
+            <h1 class="text-[24px]">Quick Link</h1>
+            <p class="text-[16px] mt-[5px]">Privacy Policy</p>
+            <p class="text-[16px]">Terms Of Use</p>
+        </div>
+        <div class="w-[205px] text-white flex flex-col gap-4">
+            <h1 class="text-[24px]">Download App</h1>
+            <p class="text-[14px] mt-[5px]">Save $3 with App New User Only</p>
+            <div class="flex items-center gap-2">
+                <img src="/ders7/png/Qr Code.png">
+                <div class="flex flex-col gap-2"> 
+                    <img src="/ders7/png/GooglePlay.png" >
+                    <img src="/ders7/png/AppStore.png" >
+                </div>
+            </div>
+        </div>  
+    </div>
+    <div class=" w-full border-b border-gray-600 border-[1px] "></div>
+    <div class="bg-black w-full h-[50px] text-gray-600 flex flex-row justify-center items-center py-4">
+        <img src="/ders7/png/Group.png" class="mr-[10px]">
+        <h1 calss=" text-[16px]">Copyright Rimel 2022. All right reserved</h1>
+    </div>
+    
+</body>
